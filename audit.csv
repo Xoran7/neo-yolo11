@@ -1,0 +1,5 @@
+issue,image,detail
+duplicate_box,crazing_120.jpg,0 0.295 0.5675 0.58 0.325
+duplicate_box,inclusion_62.jpg,1 0.245 0.5425 0.1 0.315
+duplicate_box,patches_198.jpg,2 0.895 0.565 0.21 0.45
+same_pixels,patches_101.jpg,patches_105.jpg
